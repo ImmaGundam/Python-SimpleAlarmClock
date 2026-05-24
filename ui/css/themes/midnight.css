@@ -1,0 +1,17 @@
+/* Midnight theme */
+:root {
+  --bg1: #080820;
+  --bg2: #0d0d2e;
+  --card-bg: rgba(10,10,35,0.6);
+  --card-border: rgba(80,80,200,0.25);
+  --text: #d0d0ff;
+  --text-muted: rgba(160,160,230,0.55);
+  --accent: #6366f1;
+  --accent-text-dark: #4345a4;
+  --accent-text: #fff;
+  --btn-secondary-bg: rgba(99,102,241,0.18);
+  --btn-secondary-text: #d0d0ff;
+  --fx1: #6366f1;
+  --fx2: #98a7ff;
+  --fx3: #2f3387;
+}

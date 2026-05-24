@@ -1,0 +1,17 @@
+/* Light theme */
+:root {
+  --bg1: #e9eef5;
+  --bg2: #cfd9e6;
+  --card-bg: rgba(255,255,255,0.38);
+  --card-border: rgba(255,255,255,0.6);
+  --text: #1a1a2e;
+  --text-muted: #666;
+  --accent: #007aff;
+  --accent-text-dark: #0053ad;
+  --accent-text: #fff;
+  --btn-secondary-bg: rgba(0,0,0,0.08);
+  --btn-secondary-text: #1a1a2e;
+  --fx1: #8db7ff;
+  --fx2: #ffffff;
+  --fx3: #c4d6f4;
+}

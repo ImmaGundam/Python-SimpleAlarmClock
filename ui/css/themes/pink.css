@@ -1,0 +1,17 @@
+/* Pink theme */
+:root {
+  --bg1: #ffd6ec;
+  --bg2: #ffeaf6;
+  --card-bg: rgba(255,255,255,0.45);
+  --card-border: rgba(255,180,220,0.6);
+  --text: #4a0033;
+  --text-muted: #c06090;
+  --accent: #e0006a;
+  --accent-text-dark: #980048;
+  --accent-text: #fff;
+  --btn-secondary-bg: rgba(224,0,106,0.10);
+  --btn-secondary-text: #4a0033;
+  --fx1: #ff78bc;
+  --fx2: #ffd7eb;
+  --fx3: #ffb3d7;
+}

@@ -1,0 +1,17 @@
+/* Sand theme */
+:root {
+  --bg1: #f5e6c8;
+  --bg2: #e8d5a0;
+  --card-bg: rgba(255,250,235,0.55);
+  --card-border: rgba(200,160,80,0.3);
+  --text: #3a2a10;
+  --text-muted: #8a6a30;
+  --accent: #c97c1a;
+  --accent-text-dark: #895412;
+  --accent-text: #fff;
+  --btn-secondary-bg: rgba(200,160,80,0.18);
+  --btn-secondary-text: #3a2a10;
+  --fx1: #d59a3d;
+  --fx2: #ffe1a7;
+  --fx3: #b87b2c;
+}

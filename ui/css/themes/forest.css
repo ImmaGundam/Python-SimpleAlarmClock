@@ -1,0 +1,17 @@
+/* Forest theme */
+:root {
+  --bg1: #1a3a1a;
+  --bg2: #2d5a2d;
+  --card-bg: rgba(20,50,20,0.55);
+  --card-border: rgba(100,200,100,0.2);
+  --text: #d8f0d8;
+  --text-muted: rgba(160,220,160,0.6);
+  --accent: #4caf50;
+  --accent-text-dark: #347736;
+  --accent-text: #0a1f0a;
+  --btn-secondary-bg: rgba(100,200,100,0.15);
+  --btn-secondary-text: #d8f0d8;
+  --fx1: #4caf50;
+  --fx2: #89df96;
+  --fx3: #2f7b4f;
+}

@@ -1,0 +1,17 @@
+/* Crimson theme */
+:root {
+  --bg1: #2b0000;
+  --bg2: #220022;
+  --card-bg: rgba(60,0,40,0.55);
+  --card-border: rgba(255,80,120,0.2);
+  --text: #ffe0ea;
+  --text-muted: rgba(255,160,180,0.55);
+  --accent: #ff3b5c;
+  --accent-text-dark: #ad283f;
+  --accent-text: #fff;
+  --btn-secondary-bg: rgba(255,80,120,0.15);
+  --btn-secondary-text: #ffe0ea;
+  --fx1: #ff3b5c;
+  --fx2: #ff8ca8;
+  --fx3: #ff7a3a;
+}

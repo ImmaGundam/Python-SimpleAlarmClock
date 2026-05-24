@@ -1,0 +1,17 @@
+/* Neon Dark theme */
+:root {
+  --bg1: #2a0050;
+  --bg2: #003d4a;
+  --card-bg: rgba(30,0,70,0.5);
+  --card-border: rgba(150,100,255,0.25);
+  --text: #e8d8ff;
+  --text-muted: rgba(200,170,255,0.5);
+  --accent: #a855f7;
+  --accent-text-dark: #723aa8;
+  --accent-text: #fff;
+  --btn-secondary-bg: rgba(168,85,247,0.18);
+  --btn-secondary-text: #e8d8ff;
+  --fx1: #a855f7;
+  --fx2: #ff6fc8;
+  --fx3: #36d6ff;
+}

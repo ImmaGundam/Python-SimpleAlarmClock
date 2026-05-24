@@ -1,0 +1,17 @@
+/* Ocean theme */
+:root {
+  --bg1: #00172f;
+  --bg2: #00a0dd;
+  --card-bg: rgba(0,46,92,0.56);
+  --card-border: rgba(92,205,255,0.28);
+  --text: #dbf4ff;
+  --text-muted: rgba(173,223,255,0.68);
+  --accent: #35cfff;
+  --accent-text-dark: #248dad;
+  --accent-text: #001a33;
+  --btn-secondary-bg: rgba(53,179,255,0.18);
+  --btn-secondary-text: #dbf4ff;
+  --fx1: #35cfff;
+  --fx2: #0e7dff;
+  --fx3: #00e0c7;
+}

@@ -1,0 +1,17 @@
+/* Rainbow theme */
+:root {
+  --bg1: #ffadad;
+  --bg2: #9bf6ff;
+  --card-bg: rgba(255,255,255,0.42);
+  --card-border: rgba(255,255,255,0.7);
+  --text: #1a1a2e;
+  --text-muted: #555;
+  --accent: #7c3aed;
+  --accent-text-dark: #5427a1;
+  --accent-text: #fff;
+  --btn-secondary-bg: rgba(124,58,237,0.10);
+  --btn-secondary-text: #1a1a2e;
+  --fx1: #b66cff;
+  --fx2: #ff8ec4;
+  --fx3: #7ee8ff;
+}

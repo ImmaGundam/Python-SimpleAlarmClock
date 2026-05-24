@@ -1,0 +1,17 @@
+/* Rose Dark theme */
+:root {
+  --bg1: #5c0030;
+  --bg2: #1f0010;
+  --card-bg: rgba(80,0,45,0.55);
+  --card-border: rgba(255,100,160,0.2);
+  --text: #ffdaea;
+  --text-muted: rgba(255,150,190,0.55);
+  --accent: #ff4d9e;
+  --accent-text-dark: #ad346b;
+  --accent-text: #3a0020;
+  --btn-secondary-bg: rgba(255,100,160,0.15);
+  --btn-secondary-text: #ffdaea;
+  --fx1: #ff4d9e;
+  --fx2: #ff92ca;
+  --fx3: #7a2d5f;
+}

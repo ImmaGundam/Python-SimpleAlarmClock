@@ -1,0 +1,17 @@
+/* Dark theme */
+:root {
+  --bg1: #2c2c2e;
+  --bg2: #1c1c1e;
+  --card-bg: rgba(60,60,65,0.55);
+  --card-border: rgba(255,255,255,0.12);
+  --text: #f0f0f0;
+  --text-muted: rgba(255,255,255,0.45);
+  --accent: #0a84ff;
+  --accent-text-dark: #075aad;
+  --accent-text: #fff;
+  --btn-secondary-bg: rgba(255,255,255,0.10);
+  --btn-secondary-text: #f0f0f0;
+  --fx1: #2d8cff;
+  --fx2: #7bc4ff;
+  --fx3: #3f5268;
+}
