@@ -1,0 +1,168 @@
+<div id="settings-panel">
+  <div class="settings-card">
+    <div class="settings-header">
+      <h2>Settings</h2>
+      <button class="close-btn" onclick="closeSettings()">✕</button>
+    </div>
+
+    <div class="setting-group">
+      <span class="setting-label">Display</span>
+      <div class="display-settings-grid">
+        <div class="display-setting-item">
+          <div class="toggle-row">
+            <span class="toggle-label-text">Military Time (24h)</span>
+            <label class="toggle">
+              <input type="checkbox" id="military" onchange="settingChanged()">
+              <span class="slider-track"></span>
+            </label>
+          </div>
+        </div>
+        <div class="display-setting-item">
+          <div class="toggle-row">
+            <span class="toggle-label-text">Show Date</span>
+            <label class="toggle">
+              <input type="checkbox" id="showDate" checked onchange="settingChanged()">
+              <span class="slider-track"></span>
+            </label>
+          </div>
+        </div>
+        <div class="display-setting-item">
+          <div class="toggle-row">
+            <span class="toggle-label-text">Hide Icon</span>
+            <label class="toggle">
+              <input type="checkbox" id="hideIcon" onchange="toggleIconVisibility()">
+              <span class="slider-track"></span>
+            </label>
+          </div>
+        </div>
+        <div class="display-setting-item">
+          <div class="toggle-row">
+            <span class="toggle-label-text">Disable Animations</span>
+            <label class="toggle">
+              <input type="checkbox" id="disableJS" onchange="toggleAnimations()">
+              <span class="slider-track"></span>
+            </label>
+          </div>
+        </div>
+        <div class="display-setting-item" id="browser-notifications-item">
+          <div class="toggle-row">
+            <span class="toggle-label-text">Browser Notifications</span>
+            <label class="toggle">
+              <input type="checkbox" id="browserNotifications" onchange="handleBrowserNotificationsToggle(this)">
+              <span class="slider-track"></span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="setting-group">
+      <span class="setting-label">Theme</span>
+      <div class="theme-grid" id="themeGrid"></div>
+      <div class="theme-settings-grid">
+        <div class="theme-setting-item theme-setting-item--select">
+          <div class="setting-group setting-group--compact setting-group--theme-select">
+            <span class="setting-label">Theme Animation</span>
+            <select id="themeAnimation" onchange="applyThemeAnimation(this.value)">
+              <option value="soft">Soft Drift</option>
+              <option value="aurora">Aurora Sweep</option>
+              <option value="pulse">Glass Pulse</option>
+              <option value="shimmer">Shimmer Grain</option>
+            </select>
+          </div>
+        </div>
+        <div class="theme-setting-item theme-setting-item--full">
+          <div class="opacity-row">
+            <span class="toggle-label-text">Animation Speed</span>
+            <div class="opacity-controls">
+              <input type="range" id="animationSpeed" min="0" max="200" step="1" value="100" oninput="applyAnimationSpeed(this.value)">
+              <span class="opacity-value" id="animationSpeedValue">100%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="setting-group">
+      <span class="setting-label">Font</span>
+      <div class="font-settings-grid">
+        <div class="font-setting-item font-setting-item--select">
+          <select id="font" onchange="applyFont(this.value)">
+            <option value="'DM Sans', sans-serif">DM Sans (Default)</option>
+            <option value="'Segoe UI', sans-serif">Segoe UI</option>
+            <option value="Arial, sans-serif">Arial</option>
+            <option value="Verdana, sans-serif">Verdana</option>
+            <option value="Tahoma, sans-serif">Tahoma</option>
+            <option value="Georgia, serif">Georgia</option>
+            <option value="'Times New Roman', serif">Times New Roman</option>
+            <option value="'Courier New', monospace">Courier New</option>
+            <option value="'JetBrains Mono', monospace">JetBrains Mono</option>
+          </select>
+        </div>
+        <div class="font-setting-item font-setting-item--zoom">
+          <div class="opacity-row">
+            <span class="toggle-label-text">Clock Zoom</span>
+            <div class="opacity-controls">
+              <input type="range" id="uiZoom" min="80" max="140" step="1" value="100" oninput="applyUiZoom(this.value)">
+              <span class="opacity-value" id="uiZoomValue">100%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="setting-group setting-group--alarm-sound">
+      <span class="setting-label">Alarm Sound</span>
+      <div class="alarm-sound-grid">
+        <div class="alarm-sound-main">
+          <select id="sound" onchange="settingChanged()">
+            <option value="alarm1">Standard Alarm</option>
+            <option value="alarm2">Digital Alarm</option>
+            <option value="alarm3">Classic Alarm</option>
+            <option value="gentle">Gentle Chime</option>
+            <option value="beep">Simple Beep</option>
+            <option value="buzzer">Buzzer</option>
+            <option value="custom">📁 Custom File…</option>
+          </select>
+          <button class="file-btn" id="customFileBtn" onclick="browseSound()" style="display:none;">
+            📂 Browse for sound file
+          </button>
+          <div id="custom-sound-name"></div>
+        </div>
+        <div class="btn-preview-row">
+          <button class="btn-preview" onclick="previewSound()">▶ Preview</button>
+          <button class="btn-preview" onclick="stopPreview()">■ Stop</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="setting-group setting-group--advanced">
+      <span class="setting-label">Advanced</span>
+      <div class="advanced-settings-grid">
+        <div class="advanced-setting-item advanced-setting-item--wide">
+          <div class="opacity-row">
+            <span class="toggle-label-text">Window Opacity</span>
+            <div class="opacity-controls">
+              <input type="range" id="windowOpacity" min="20" max="100" step="1" value="100" oninput="applyWindowOpacity(this.value)">
+              <span class="opacity-value" id="opacityValue">100%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="setting-group" id="wake-group">
+      <span class="setting-label">Wake from Sleep</span>
+      <button class="wake-btn" id="wake-btn" onclick="handleWakeBtn()">
+        <span class="wake-btn-os" id="wake-btn-os">⏳ Detecting...</span>
+        <span class="wake-btn-status" id="wake-btn-status"></span>
+      </button>
+    </div>
+
+    <div class="settings-footer">
+      <a href="https://SimpleAlarmClock.com" target="_blank">SimpleAlarmClock.com</a>
+      <div class="settings-footer-version">Web - Version 1.3.2</div>
+    </div>
+  </div>
+</div>
+<input type="file" id="fileInput" accept="audio/*" style="display:none" onchange="handleCustomFile(this)">
