@@ -2,9 +2,10 @@
 
 <p align="center">
 
-<img width="200" height="200" alt="clock" src="https://github.com/user-attachments/assets/8e01c4da-14ac-4748-8b74-f1f1ff9e7b26" />
+<img width="200" height="200" alt="clock" src="https://github.com/user-attachments/assets/0d0c8e3f-c54b-4bfb-b6f9-8a7a8e5ecc77" />
 <p align="center">
-A lightweight alarm clock that runs directly in your browser with customizable themes, fonts and alarms. Made in HTML, CSS and JavaScript.<br>
+  <b>Current version:</b> 1.3.2<br>
+An alarm clock that runs directly in your browser with customizable themes, fonts and alarms. <br>Powered in JavaScript.<br>
 <a href="https://www.simplealarmclock.com">SimpleAlarmClock.com</a><br>
 </p>
 <p align="center">
