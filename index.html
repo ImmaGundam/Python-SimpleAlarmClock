@@ -1,0 +1,50 @@
+<!-- SimpleAlarmClock.com v1.3.2 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simple Alarm Clock</title>
+<link rel="icon" href="assets/icon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="main.css">
+<link rel="stylesheet" href="ui/css/settings.css">
+<link id="theme-css" rel="stylesheet" href="ui/css/themes/light.css">
+<link rel="stylesheet" href="dist/web/browser-nav.css">
+</head>
+<body class="clock-body in-browser">
+<!-- ── MAIN CARD ── -->
+<div class="main-card-stage" id="main-card-stage">
+<div class="card" id="main-card">
+  <div class="clock-wrap">
+    <div id="clock">00:00:00</div>
+    <div id="date-display"></div>
+  </div>
+
+  <div id="alarm-status"></div>
+
+  <div class="input-row">
+    <input type="time" step="1" id="alarmTime">
+  </div>
+
+  <button class="btn btn-primary" id="alarmButton" onclick="alarmAction()">
+    Set Alarm
+  </button>
+
+  <div class="divider"></div>
+
+  <button class="btn btn-secondary" onclick="openSettings()">
+    ⚙️ Settings
+  </button>
+</div>
+
+<!-- Toast -->
+<div id="toast"></div>
+<script src="dist/web/host-hooks.js"></script>
+<script src="ui/js/app-core.js"></script>
+<script src="ui/js/settings.js"></script>
+<script src="dist/web/browser-nav.js"></script>
+<script src="dist/web/browser-notifications.js"></script>
+</body>
+</html>
